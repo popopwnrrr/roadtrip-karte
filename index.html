@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Roadtrip-Karte</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07566b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Roadtrip">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="style.css">
+</head><body>
+<div id="map" aria-label="Karte"></div>
+<div id="net" role="status" hidden>Ohne Netz: einfache Karte mit Hauptstraßen</div>
+<div id="btns"><button id="all">Ganze Route</button><button id="me" aria-pressed="false">Mein Standort</button></div>
+<main id="sheet">
+ <button id="grip" aria-expanded="false" aria-controls="more"><span id="head"><b>Wo seid ihr gerade?</b><span>Tippt auf „Mein Standort“.</span></span><i aria-hidden="true"></i></button>
+ <div id="more" hidden>
+  <h2 id="nearh">Sehenswürdigkeiten entlang der Route</h2><ul id="near"></ul>
+  <h2>Stationen</h2><ol id="stops"></ol>
+  <h2>Ohne Empfang nutzen</h2>
+  <p id="off">Die Karte wird für unterwegs gespeichert …</p>
+  <p>Legt die Seite auf den Home-Bildschirm: am iPhone in Safari über „Teilen“, bei Android im Browser-Menü. Öffnet sie dort einmal mit Netz. Danach laufen Standort, Route und Tipps auch ohne Empfang.</p>
+  <p>Ohne Netz seht ihr Hauptstraßen, Orte und die Route, aber keine kleinen Straßen. Zum Navigieren braucht ihr Google Maps mit geladenen Offline-Karten.</p>
+  <p>Euer Standort bleibt auf dem Handy. Mit Netz lädt die Seite Kartenbilder von OpenStreetMap für den sichtbaren Ausschnitt.</p>
+  <p><b>Notruf in den USA: 911</b></p>
+ </div>
+</main>
+<script src="leaflet.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body></html>
